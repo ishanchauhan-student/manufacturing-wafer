@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+streamlit_bundle/
+data/raw/
+data/processed/
+artifacts/demo/
+*.pkl
+*.zip
+*.tar.gz
+*.log

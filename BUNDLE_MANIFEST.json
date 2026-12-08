@@ -1,0 +1,150 @@
+{
+  "entrypoint": "streamlit_app.py",
+  "files": {
+    ".dockerignore": {
+      "bytes": 167,
+      "sha256": "056a09ee47b5f7b7143a7611c35999f1d16188f34534456725da8823f9d0dbd8"
+    },
+    ".gitignore": {
+      "bytes": 194,
+      "sha256": "56798ddcb5183e7a690689bf1450997db42de1492132345e0a16927b6a63cc90"
+    },
+    ".streamlit/config.toml": {
+      "bytes": 280,
+      "sha256": "6b4dfe566805f9d4a7f97262c43e2cb6def33cd0b7f0cdbed0d6651f1981959a"
+    },
+    "Dockerfile": {
+      "bytes": 496,
+      "sha256": "139c79127890ba0be3b89db32f7dc32e130776ce0af2f33116df76f1bd4f2722"
+    },
+    "README.md": {
+      "bytes": 1874,
+      "sha256": "d457cd7aaf01697d053e9ab7020917559f817fd383dcfba808aa9794d9fa097f"
+    },
+    "STREAMLIT_DEPLOY.md": {
+      "bytes": 8803,
+      "sha256": "bdcbcf9f5f0a50732baff185f72e86db2fb31257e8deea6b5707f1370025847e"
+    },
+    "artifacts/cnn_portable.npz": {
+      "bytes": 91386,
+      "sha256": "9cb308889b6d616e52de2aa790d5a1b346c650097069e2d40f1eb0264356439e"
+    },
+    "artifacts/cnn_report.json": {
+      "bytes": 488482,
+      "sha256": "fad7944b9b555c8b1fe066b687c758484ee82f6da168a1f9101492f911fc1c52"
+    },
+    "artifacts/sensor_portable.json": {
+      "bytes": 194892,
+      "sha256": "258a5692dcfaba251fd5291afae38c8525b33f8f8535edc756e28c7da1383ad6"
+    },
+    "artifacts/sensor_report.json": {
+      "bytes": 507403,
+      "sha256": "af318d0bb5fb34d9310d293ac087b2d17ee03bac765ba8c820f378c17fccdf9c"
+    },
+    "artifacts/wafer_model.joblib": {
+      "bytes": 13348719,
+      "sha256": "914985d21d416591900a7bccf04a018702ead7d98fcc48841d5a42a60c499ab6"
+    },
+    "artifacts/wafer_report.json": {
+      "bytes": 151655,
+      "sha256": "8f77fe13360333934143c4ceb351e91cf06645df2614e6202762912fecda2d2e"
+    },
+    "docs/DATASETS.md": {
+      "bytes": 3172,
+      "sha256": "7fb8d01ca34f9395d1f5dac001eacaa8faf1f8c02938fba2f6421add00529891"
+    },
+    "docs/METHODOLOGY.md": {
+      "bytes": 8816,
+      "sha256": "e6f3a1090c80954531ea72cf2106c8f83158879901ea8faa9d4417a6c9a4a1e0"
+    },
+    "docs/PROJECT_GUIDE.md": {
+      "bytes": 4709,
+      "sha256": "c5d6f11a57c2fd0f7822b288a6fc9c8bd691ca072579c8c744f89b4a5d75db80"
+    },
+    "docs/SENSOR_RESULTS.md": {
+      "bytes": 13036,
+      "sha256": "1318aa86b92231d51835c2f6a545da7692a001e6464f6141d0e467b896f2280c"
+    },
+    "docs/STREAMLIT_VERIFICATION.md": {
+      "bytes": 8930,
+      "sha256": "54e53ae02a615150fc352398b50834450c5cb072b4e5fc104d13f821c071b222"
+    },
+    "docs/WAFER_RESULTS.md": {
+      "bytes": 10230,
+      "sha256": "17cc0936fc5a6cfe11db6ec8b15baa80a637c4391ecea5bfca972df3581bae8a"
+    },
+    "examples/README.md": {
+      "bytes": 769,
+      "sha256": "810aeea4322abf53beb85d20e65d7f5e93b1c3968b126dd5260afcd4a091c265"
+    },
+    "examples/sensor_record.csv": {
+      "bytes": 10172,
+      "sha256": "e5eb2673eb9e13e6109559f00533bda5a44886bfb1b731ad3fef6954594ff5a9"
+    },
+    "examples/sensor_record.json": {
+      "bytes": 7920,
+      "sha256": "4fc670a172ba99250f921ef6eb01259ee5adfaf791559b57361eb8647e6e3d11"
+    },
+    "examples/wafer_map.csv": {
+      "bytes": 3240,
+      "sha256": "2124cd91452df7c331262ef8130a2de836650662295109cdb5b1f441b27574b5"
+    },
+    "examples/wafer_map.json": {
+      "bytes": 4889,
+      "sha256": "3bf9079aa6f50fd5e98cf5813e5e4efcb4418ae74dad6aa0c8b55d84bd127cd6"
+    },
+    "requirements.txt": {
+      "bytes": 260,
+      "sha256": "0e36b03bfc060267dcdfdc3ac7ce2313489443df9e4cc306f0fffdecea620564"
+    },
+    "scripts/build_streamlit_bundle.py": {
+      "bytes": 7946,
+      "sha256": "5a7578fa9fe813183bd9a41956f10af40627752847018112998461f789cf05b1"
+    },
+    "scripts/check_streamlit_deployment.py": {
+      "bytes": 9100,
+      "sha256": "22214024f408e481836ff7512866a77d82e7ec306801d42613c38d5a0a048593"
+    },
+    "streamlit_app.py": {
+      "bytes": 296,
+      "sha256": "24c86be54e2dfe6b992f6947946e4a8b96dd6eef68a2ed742ee0eea99df5d559"
+    },
+    "waferiq/__init__.py": {
+      "bytes": 84,
+      "sha256": "df5ad64cd899ca2df40baccfda9bd1f3b3133d4fb2bb3f503c08d532d7b27c3d"
+    },
+    "waferiq/portable_cnn.py": {
+      "bytes": 7200,
+      "sha256": "e881aa82d5e8c341b90cdb1cd48f396ec22c3202e36b0b3bcee8f742bc22745b"
+    },
+    "waferiq/sensors.py": {
+      "bytes": 39403,
+      "sha256": "fa7b98eab9d08224e07f0adc9969161a007e2539d620b715874ebf7d59c677df"
+    },
+    "waferiq/streamlit_service.py": {
+      "bytes": 9553,
+      "sha256": "6c1743bb8b9638184fedd036e4c47f812b6747c4a864c227929c27095df7e2ed"
+    },
+    "waferiq/streamlit_ui.py": {
+      "bytes": 42096,
+      "sha256": "a97484fa9eddd6bd250ebabbf2d14315ef43ce707a56ecd16808f32e3496556c"
+    },
+    "waferiq/wafers.py": {
+      "bytes": 32585,
+      "sha256": "48c627177d41e9cd0813ee7b2ab85ae942409a81dbab1d4389de8d116de0af13"
+    }
+  },
+  "kind": "waferiq-streamlit",
+  "python": "3.12",
+  "runtime_dependencies": {
+    "Pillow": "13.0.0",
+    "joblib": "1.5.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "plotly": "7.2.0",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "streamlit": "1.68.0"
+  },
+  "schema_version": 1
+}

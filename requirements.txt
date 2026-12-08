@@ -1,0 +1,10 @@
+# Native Streamlit dashboard and live inference. Use Python 3.12.
+# Pins match the environment used to verify the bundled trained models.
+streamlit==1.68.0
+plotly==7.2.0
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+Pillow==13.0.0

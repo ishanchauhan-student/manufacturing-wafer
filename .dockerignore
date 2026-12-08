@@ -1,0 +1,16 @@
+.git
+.openai
+.env
+.env.*
+.streamlit/secrets.toml
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+data
+artifacts/*_split.csv
+artifacts/demo
+streamlit_bundle
+*.zip
+*.tar.gz
+*.log
